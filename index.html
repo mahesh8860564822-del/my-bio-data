@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahi mehra | Personal Portfolio</title>
+<link rel="stylesheet" href="index.css
+">
+</head>
+<body>
+
+<header>
+<h2>Mahi mehra</h2>
+<button class="btn" onclick="toggleTheme()">Theme</button>
+</header>
+
+<section>
+<h1>Hello, I'm mahi mehra 💖</h1>
+
+<!-- Replace this image src with your real photo -->
+<img src="https://static.vecteezy.com/system/resources/thumbnails/025/463/773/small/hacker-logo-design-a-mysterious-and-dangerous-hacker-illustration-vector.jpg" class="profile">
+
+<p>I am a Front-End Developer from India.  
+I love building creative and interactive websites.</p>
+
+<div id="clock"></div>
+<p id="visitor"></p>
+
+<button class="btn" onclick="showMotivation()">Motivate Me</button>
+<button class="btn" onclick="downloadCV()">Download CV</button>
+</section>
+
+<section>
+<h2>My Skills</h2>
+
+<div class="card">
+<p>HTML</p>
+<div class="progress"><div data-width="90%"></div></div>
+
+<p>CSS</p>
+<div class="progress"><div data-width="85%"></div></div>
+
+<p>JavaScript</p>
+<div class="progress"><div data-width="80%"></div></div>
+</div>
+</section>
+
+<section>
+<h2>Contact Me</h2>
+<input type="text" id="name" placeholder="Your Name"><br><br>
+<input type="email" id="email" placeholder="Your Email"><br><br>
+<textarea id="message" placeholder="Your Message"></textarea><br><br>
+<button class="btn" onclick="validateForm()">Send Message</button>
+</section>
+
+<footer>
+© 2026 Mahi mehra | Personal Portfolio
+</footer>
+
+<div id="toast"></div>
+
+<div id="welcome">
+<h3>Welcome to My Website 💖</h3>
+<button onclick="closeWelcome()">Start</button>
+</div>
+
+<script src="index.js"></script>
+
+</body>
+</html>
